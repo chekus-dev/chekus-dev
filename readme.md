@@ -293,13 +293,6 @@ No third-party packages in any of them — the point was to understand `net/http
 
 <br/>
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chekus-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=f97316&icon_color=f97316" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chekus-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=f97316" alt="Top languages" />
-
 </div>
 
 <br/>
