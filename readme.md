@@ -309,7 +309,7 @@ I'm open to client projects and collaboration. If you've got something worth bui
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌍_Portfolio-f97316?style=for-the-badge)](https://my-online-cv.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/🌍_Portfolio-f97316?style=for-the-badge)](https://my-online-cv-4.onrender.com/)
 [![Email](https://img.shields.io/badge/📫_Email_Me-0f172a?style=for-the-badge)](mailto:chekusjoseph@yahoo.com)
 
 <br/>
